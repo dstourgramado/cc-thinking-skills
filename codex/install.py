@@ -101,7 +101,7 @@ def files_for(name: str, revision: str) -> dict[str, bytes]:
             raise ValueError("Router invocation changed: review the adapter")
         body = body.replace(CLAUDE_INVOCATION, CODEX_INVOCATION)
     skill = f"---\nname: {name}\ndescription: {json.dumps(description, ensure_ascii=False)}\n---\n{body}"
-    title = re.search(r"^# (.+)$", body, re.M).group(1)
+    title = "Raciocínio lógico avançado" if name == ROUTER else re.search(r"^# (.+)$", body, re.M).group(1)
     short = f"Apply {name.removeprefix('thinking-').replace('-', ' ')} reasoning"
     if len(short) < 25:
         short += " framework"

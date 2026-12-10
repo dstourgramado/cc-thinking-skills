@@ -1,6 +1,8 @@
 # Codex installation
 
 This additive adapter leaves all 28 source skills and the MIT license unchanged.
+The router's display name is **Raciocínio lógico avançado**; its stable technical
+identifier remains `thinking-model-router` so existing routes keep working.
 Its purpose is to preserve the catalog's selective loading and avoid spending
 tokens on 27 irrelevant procedures. It makes no measured accuracy or cost claim.
 
