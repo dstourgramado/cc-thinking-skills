@@ -1,0 +1,51 @@
+# Origem dos procedimentos
+
+Adaptação para o Claude: o `SKILL.md` foi escrito para este pacote; tudo em `references/` é cópia sem alteração das fontes abaixo, ambas sob licença MIT (textos em `licenses/`).
+
+| Fonte | Commit | Conteúdo |
+|---|---|---|
+| https://github.com/tjboudreaux/cc-thinking-skills | `7b8fece345dfaa11773be7152ccd194589cb5437` | 28 procedimentos em `references/` |
+| https://github.com/obra/superpowers | `522986dabe61efd8bee711a6ffe30df679cf6195` | skill `systematic-debugging` em `references/debugging/` |
+
+Não há medição de ganho de desempenho para este pacote. A avaliação do repositório de origem é direcional, não conclusiva.
+
+## SHA-256
+
+```
+41f47abf7be896c870173738e108e902b49497807a2c8b040c8144bf7128f01c  licenses/cc-thinking-skills-LICENSE.txt
+a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400  licenses/superpowers-LICENSE.txt
+1996c6a4218a038de2daa987f77676fbb23fa5fba6dd11f3ab74f6233e9b7a9f  references/bounded-rationality.md
+0c740956cb49af3682678968aecafee4e89076f096b36284e5bc09f1a6d615d9  references/circle-of-competence.md
+65ffbfeadf1348e978fe56679174a883b378a162fc0c12cf83edfc609b552882  references/cynefin.md
+40ae5ebe497fdf310200e43fe986552546d0a22837c0d39e855db1cfd33eb88e  references/debugging/condition-based-waiting-example.ts
+e8318032f57e4c93727f426a4a54c7ece688b5e5303061f8bf987d0c926918bd  references/debugging/condition-based-waiting.md
+09859b8ddde6fc68802c82565308403f9e19dbd8014c9760be6160dcf25f6f41  references/debugging/defense-in-depth.md
+dd7b8f13c4cc2a24b33ff87b18da9248f3e1c80a085c3316224f69ff0fa5c43c  references/debugging/find-polluter.sh
+75b933b6a8c40bdb2031b10f21654395b56ec6ab6bc7b018c18d3fe57aeb7fb8  references/debugging/root-cause-tracing.md
+4dde5f76c1be1fa303299b7396dfe628ea91ed46e77287886894192647ef7ea8  references/debugging/systematic-debugging.md
+21d597c896c79dbebd5f0b9914686d4f454627bb8da3760794f77a1f190b9dfe  references/effectuation.md
+a3fd307e169b420a9eebce847849a6778435fe83cf8e1d130d59e98453e617cb  references/first-principles.md
+366f1d0c5e5efec152868aae7d9f0cbffa0064b99fecdf79907f9c41d23fb367  references/five-whys-plus.md
+bfeb61a07611a7ba1f4de4bf1807a35f1466aa6bb6ac29f6588eaa861e59929f  references/jobs-to-be-done.md
+0e109e099804913df818dc1aa10fe6c17713f0aba40e9e9f1ecac61eab938d41  references/kepner-tregoe.md
+82c22f0fdb5d8730c56344814aeb1b122c636ebfce84d158d312612729615338  references/lindy-effect.md
+49692f7757be7a869d774dc95c6183fb42aa3d3be2a46080d8fa360fcb34cf49  references/map-territory.md
+f71486975e318a1571f291ab089277d12d996f8df0951279ff74129f8429e604  references/margin-of-safety.md
+8c37407d77d1c75985a44822c0f229457475969c762d91b74eefb9a897910848  references/model-combination.md
+b230ab2d3dd4e44d04b031b1a33b1bca3415500b0ba142ff4bbe1cda27422411  references/model-router.md
+b5120a4734a5652dcd14952347f1a6d906460e465fde9c8ffd6a6f842b8b2a29  references/ooda.md
+d6a83af92038d1430919370738a05efba329f70d49724d0702ac3e6e90c1c841  references/opportunity-cost.md
+a38aff195dcdb7b4932bbf12fe4e78d1cd69b9412c15b6aa2e9d855560a2d482  references/pre-mortem.md
+e597f111923ea19b59ec5a0831c88f678b21141a6c7d258c7fc76eae5bb32ff5  references/probabilistic.md
+f1654bd34e07b37059ac9ab099b635722a45ead513bdc70a0c4c6ef15f9e8908  references/red-team.md
+674f597cbc2f5e3cb154fba82400b841cf573f16049c8f0dc43f76b65522946b  references/reversibility.md
+fc0440edac8f2fc4787d7fd1daa5d465de1115dac1e8e282741908ccaf28026d  references/scientific-method.md
+bd1fe2b01aa56b26c189f75824dcb7fad4fc3cf55de56e422dd32fadb3d27a88  references/second-order.md
+64a510f0b7ad190b2f346571f9fe36fb8b96b53d913cac97b2f7eb094af0b0b8  references/socratic.md
+89c1401a53367897909c15d67d2d222ef9648fb616346af4779ffce81154d5c3  references/steel-manning.md
+0c8b5259eded742bbfa1179a3a70bbb4fc230f699a8bbfa9f31519f7b2e75cb7  references/systems.md
+0a5c64afacbd2112b227cdd788497ed7c19fcfb35f74efce1adb4a18d893f7da  references/theory-of-constraints.md
+782ce38969ef05dec63281598ef32f1dab359df9dc8691fe648d0eb5a266c93c  references/thought-experiment.md
+4bdde5c7aefa08d0e75e83f5344303a1f8135b61fd94198db38403757ef8cb69  references/triz.md
+538edd051bee63a1bddc1897c94736766d7abbc1d966653e929889cabae2ba12  references/via-negativa.md
+```
